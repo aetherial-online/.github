@@ -9,7 +9,13 @@
 ### **The Invisible Stateless Data Fabric**
 **Physical per-tenant isolation · Client-side Zero-Knowledge (`AES-256-GCM`) · `< 2.0 ms` Flash Hydration · `0.0 MB` Idle RAM**
 
-[![Website]([https://shields.io](https://badgen.net/badge/Website/Aetherial.online/purple))](https://aetherial.online)
+<div align="center">
+  <a href="https://aetherial.online" target="_blank" rel="noopener noreferrer"><strong>Website</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://aetherial.online" target="_blank" rel="noopener noreferrer"><strong>Documentation</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://aetherial.online" target="_blank" rel="noopener noreferrer"><strong>Early Access</strong></a>
+</div>
 
 </div>
 
