@@ -1,0 +1,43 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg">
+  <img alt="ÆTHERIAL" src="./assets/logo-dark.svg" width="240">
+</picture>
+
+### **The Invisible Stateless Data Fabric**
+**Physical per-tenant isolation · Client-side Zero-Knowledge (`AES-256-GCM`) · `< 2.0 ms` Flash Hydration · `0.0 MB` Idle RAM**
+
+[![Website](https://shields.io)](https://aetherial.online)
+[![Architecture of Zero](https://shields.io)](https://aetherial.online)
+[![Developer Beta](https://shields.io)](https://aetherial.online)
+
+</div>
+
+---
+
+### What We Are Building
+
+**Ætherial** eliminates the legacy database trilemma. Instead of forcing engineering teams to choose between insecure shared-table pools, `300ms–2.5s` serverless cold starts, or paying 24/7 for idle database clusters, Ætherial turns cold object storage (**AWS S3, Cloudflare R2, GCS, or Sovereign On-Premise**) into a **sub-millisecond, 5-in-1 multi-engine data fabric**—cutting cloud infrastructure TCO by up to **80%**.
+
+* **Zero-Knowledge & BYOB/BYOK Custody:** Every tenant or end-user lives in its own `AES-256-GCM` sealed `.aetherial.bin` volume inside *your own* bucket. Clear-text business payloads and keys never touch Ætherial’s servers.
+* **Deterministic Memory Hygiene (`mlock` + `zeroize`):** Decrypted pages are pinned in swap-locked RAM and wiped to `0x00` (`0.0 MB` residual) the microsecond execution completes.
+* **Unified 5-in-1 Poly-Engine:** Relational SQL, JSON Documents, Nanosecond KV Cache, Embedded Graphs, and Vector RAG / FIFO Queues through one atomic call: `aetherial.execute()`.
+* **`1 ms` GDPR Crypto-Shredding & Fractal B2B2B (`Overlord™`):** Instant cryptographic Right-to-be-Forgotten erasure and infinite recursive multi-tier isolation (`D1 -> D2 -> Dn`).
+
+---
+
+### Public Repositories
+
+| Repository | Description | License |
+| :--- | :--- | :--- |
+| **[`aetherial-sdk`](https://github.com)** | Official multi-language client wrappers (`TypeScript`, `Python`, `Rust`, `Go`, `WASM`) exposing `aetherial.execute()`, parallel shadow migration, and open-format export (`SQL / JSON / Parquet`). | **MIT** *(Wrapper)* |
+| **[`aetherial-zero-footprint`](https://github.com)** | Standalone open-source runtime primitives for swap-locked physical memory (`mlock` / `VirtualLock`), volatile `zeroize()` wiping, and multi-pass `fsync` file shredding. | **AGPLv3 / Commercial** |
+
+---
+
+### Get Started & Early Access
+
+* **Join Developer Beta & Design Partner Program:** [https://aetherial.online](https://aetherial.online)
+* **Technical & Security Inquiries:** `info@aetherial.online`
