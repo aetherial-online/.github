@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg">
-  <img alt="ÆTHERIAL" src="./assets/logo-dark.svg" width="240">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/aetherial-logo-hor.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/aetherial-logo-hor.svg">
+  <img alt="ÆTHERIAL" src="./assets/aetherial-logo-hor.svg" width="240">
 </picture>
 
 ### **The Invisible Stateless Data Fabric**
