@@ -36,8 +36,8 @@
 
 | Repository | Description | License |
 | :--- | :--- | :--- |
-| **[`aetherial-sdk`](https://github.com)** | Official multi-language client wrappers (`TypeScript`, `Python`, `Rust`, `Go`, `WASM`) exposing `aetherial.execute()`, parallel shadow migration, and open-format export (`SQL / JSON / Parquet`). | **MIT** *(Wrapper)* |
-| **[`aetherial-zero-footprint`](https://github.com)** | Standalone open-source runtime primitives for swap-locked physical memory (`mlock` / `VirtualLock`), volatile `zeroize()` wiping, and multi-pass `fsync` file shredding. | **AGPLv3 / Commercial** |
+| **[`hercules-olap`](https://github.com/aetherial-online/hercules-olap)** |  standalone, single-binary columnar database engine written in 100% safe Rust. Designed for real-time telemetry, log ingestion, observability, and high-concurrency analytical queries,combines lock-free `Apache Arrow` in-memory ingestion buffers, crash-safe Write-Ahead Logging (WAL), background ZSTD-compressed `Apache Parquet` compaction, and vectorized `Apache DataFusion` SQL execution—with `zero C++ dependencies`. | **AGPLv3 / Commercial** |
+| **[`aetherial-zero-footprint`](https://github.com/aetherial-online/aetherial-zero-footprint)** | Standalone open-source runtime primitives for swap-locked physical memory (`mlock` / `VirtualLock`), volatile `zeroize()` wiping, and multi-pass `fsync` file shredding. | **AGPLv3 / Commercial** |
 
 ---
 
