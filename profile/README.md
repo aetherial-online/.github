@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/aetherial-online/.github/blob/main/asets/aetherial-logo-hor-light.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor-light.png">
   <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor-light.png" width="320">
 </picture>
 
