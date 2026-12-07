@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor.png">
-  <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor.png" width="240">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg">
+  <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg" width="360">
 </picture>
 
 ### **The Invisible Stateless Data Fabric**
