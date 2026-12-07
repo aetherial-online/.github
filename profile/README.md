@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg">
-  <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg" width="360">
+  <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/favicon.svg" width="200">
 </picture>
 
 ### **The Invisible Stateless Data Fabric**
