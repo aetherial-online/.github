@@ -6,7 +6,6 @@
   <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor-light.png" width="320">
 </picture>
 
-# **ÆTHERIAL**
 ### **The Invisible Stateless Data Fabric**
 **Physical per-tenant isolation · Client-side Zero-Knowledge (`AES-256-GCM`) · `< 2.0 ms` Flash Hydration · `0.0 MB` Idle RAM**
 
