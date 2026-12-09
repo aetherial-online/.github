@@ -6,8 +6,7 @@
   <img alt="ÆTHERIAL" src="https://github.com/aetherial-online/.github/blob/main/assets/aetherial-logo-hor-light.png" width="320">
 </picture>
 
-# ÆTHERIAL
-### **Extreme Speed. Unlimited Scale. Zero-Knowledge.**
+### **ÆTHERIAL - Extreme Speed. Unlimited Scale. Zero-Knowledge.**
 **The Sovereign Data, AI, Security & Compliance Platform — `65 Zeros → 1 Platform`**
 **Physical per-tenant isolation · Client-side Zero-Knowledge· `< 2.0 ms` Flash Hydration · `0.0 MB` Idle RAM**
 
