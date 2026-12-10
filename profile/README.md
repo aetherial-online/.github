@@ -204,4 +204,4 @@ We build our foundational storage, memory-hygiene, and high-performance Rust cra
 ### Get Started & Early Access
 
 * **Join Developer Beta & Design Partner Program:** [https://aetherial.online](https://aetherial.online)
-* **Technical & Security Inquiries:** `info@aetherial.online`
+* **Talk with the Founder:** `info@filipposecchi.com`
