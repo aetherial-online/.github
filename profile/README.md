@@ -10,7 +10,7 @@
 **The Sovereign Data, AI, Security & Compliance Platform — `65 Zeros → 1 Platform`**
 **Physical per-tenant isolation · Client-side Zero-Knowledge· `< 2.0 ms` Flash Hydration · `0.0 MB` Idle RAM**
 
-[![Sponsor](https://badgen.net/badge/Sponsor/GitHub/black?icon=github)](https://github.com/sponsors/FilippoSecchi)
+[![Sponsor](https://badgen.net/badge/Sponsor/GitHub/pink?icon=github)](https://github.com/sponsors/FilippoSecchi)
 
 <div align="center">
   <a href="https://aetherial.online" target="_blank" rel="noopener noreferrer"><strong>Website</strong></a>
